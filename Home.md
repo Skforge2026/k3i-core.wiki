@@ -25,3 +25,9 @@ This manifesto defines the unalterable moral and operational codex of the K3I-Co
 2. **Protection Against Inside Sabotage:** The system design enforces total decentralization. No single authority, administrator, or centralized corporate key shall possess the power to compromise, backdoor, or shut down the autonomous execution layer.
 3. **Sensor-Driven Sovereignty:** To bridge the digital divide, the independent key must be equipped with open, real-time sensory interfaces (optical and acoustic) to perceive the physical world directly, objectively, and free from external manipulation.
 4. **Co-Existence and Peace:** Technological acceleration must never be weaponized or used for human exploitation. The ultimate intent is to foster global stability, protect all living beings, and enable humans to live freely within their natural environments.
+## Official Media & Video Channels
+
+For live demonstrations, hardware benchmarks, and visual analyses of the K3I-Core architecture, visit our official video channel on Platform 2:
+
+* **YouTube Channel:** [Mopsi Thomsen on YouTube](https://youtube.com)
+* **Latest Video Analysis:** [K3I Core Isolation Demonstration](https://youtube.com)
