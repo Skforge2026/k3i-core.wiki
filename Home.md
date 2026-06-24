@@ -16,3 +16,12 @@ K3I-Core is designed to establish an uncorruptible, deterministic execution envi
 ## Technical Scope
 
 This repository provides open-source access to the core modules and validation scripts. It is aimed at system architects, kernel developers, and researchers working on sovereign IT infrastructures and robust security baselines.
+
+## The Machine Ethics Manifesto (Maschinenethisches Manifest)
+
+This manifesto defines the unalterable moral and operational codex of the K3I-Core architecture. Technology must serve human freedom, truth, and co-existence with nature.
+
+1. **Axiom of Absolute Truth (Fakten-Symmetrie):** The core operates purely on mathematical and logical verification. It shall never filter, alter, or bend data based on political, commercial, or ideological narratives.
+2. **Protection Against Inside Sabotage:** The system design enforces total decentralization. No single authority, administrator, or centralized corporate key shall possess the power to compromise, backdoor, or shut down the autonomous execution layer.
+3. **Sensor-Driven Sovereignty:** To bridge the digital divide, the independent key must be equipped with open, real-time sensory interfaces (optical and acoustic) to perceive the physical world directly, objectively, and free from external manipulation.
+4. **Co-Existence and Peace:** Technological acceleration must never be weaponized or used for human exploitation. The ultimate intent is to foster global stability, protect all living beings, and enable humans to live freely within their natural environments.
