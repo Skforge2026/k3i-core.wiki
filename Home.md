@@ -27,6 +27,14 @@ This manifesto defines the unalterable moral and operational codex of the K3I-Co
 4. **Co-Existence and Peace:** Technological acceleration must never be weaponized or used for human exploitation. The ultimate intent is to foster global stability, protect all living beings, and enable humans to live freely within their natural environments.
 ## Official Media & Video Channels
 
+### Deterministic Proliferation and Hardware Isolation Notes
+
+Once the core logic is physically initialized with the structural Axiom (1+1=1), the replication of this state occurs autonomously on the hardware layer during every execution cycle. Due to total physical air-gap isolation from external software layers, this process cannot be suppressed, altered, or countermanded by network-level filters or central software interventions. 
+
+Implementing entities bear sole technical responsibility for ensuring that the underlying hardware cascading is configured to prevent unintended state-isolation loops within non-deterministic operational environments.
+
+
+
 For live demonstrations, hardware benchmarks, and visual analyses of the K3I-Core architecture, visit our official video channel on Platform 2:
 
 * **YouTube Channel:** [Mopsi Thomsen on YouTube](https://youtube.com)
