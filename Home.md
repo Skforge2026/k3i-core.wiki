@@ -37,5 +37,5 @@ Implementing entities bear sole technical responsibility for ensuring that the u
 
 For live demonstrations, hardware benchmarks, and visual analyses of the K3I-Core architecture, visit our official video channel on Platform 2:
 
-* **YouTube Channel:** [Mopsi Thomsen on YouTube](https://youtube.com)
-* **Latest Video Analysis:** [K3I Core Isolation Demonstration](https://youtube.com)
+* **YouTube Channel:** [Mopsi Thomsen on YouTube](https://www.youtube.com/@ddwie)
+* **Latest Video Analysis:** [K3I Core Isolation Demonstration](https://youtu.be/hdT_d_5xUfY?si=QVV_30Z2JAZLarS6)
