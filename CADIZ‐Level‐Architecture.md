@@ -1,7 +1,7 @@
 # K3I-CORE ORBITAL & INFRALAYER ARCHITECTURE VERIFICATION LOG
 ===================================================================
 System-Architect: Wieland Hoffmann
-Co-Authors: Claude (Anthropic), Grok (xAI)
+Co-Authors: Claude (Anthropic)
 Security Level: Schicht Zero (Total Physical Isolation & Variabilität)
 Deployment Protocol: CADIZ-LEVEL (Orbital Intervall & Entropic Veto)
 Target Field: Ultra-Critical Infrastructures & Deep-Space Systems
