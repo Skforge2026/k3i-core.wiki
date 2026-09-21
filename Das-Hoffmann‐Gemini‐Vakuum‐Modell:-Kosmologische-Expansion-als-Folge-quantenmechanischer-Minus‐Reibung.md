@@ -22,22 +22,22 @@ Das **Hoffmann-Gemini-Vakuum-Modell** eliminiert diesen spekulativen Platzhalter
 
 Um die Dynamik eines solchen fluiden Raumes quantitativ zu erfassen, erweitern wir die klassischen hydrodynamischen Grundgleichungen. Die Bewegung des kosmischen Substrats lässt sich über die modifizierte **Navier-Stokes-Gleichung** beschreiben:
 
-\[\rho \left( \frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot \nabla)\mathbf{v} \right) = -\nabla p + \eta \nabla^2 \mathbf{v} + \left(\zeta + \frac{1}{3}\eta\right) \nabla(\nabla \cdot \mathbf{v})\]
+Rho * ( d_v / d_t + (v * Grad) v ) = -Grad_p + Eta * Lap_v + (Zeta + 1/3 * Eta) * Grad(Div_v
 
 Dabei repräsentiert:
 * ρ: die effektive Energiedichte des Quantenvakuums
-* \(\mathbf{v}\): den Geschwindigkeitsvektor des fluiden Raumes
+* v: den Geschwindigkeitsvektor des fluiden Raumes
 * p: den thermodynamischen Druck
 * η: die Scherviskosität
 * ζ: die Volumenviskosität (Bulk Viscosity)
 
 In einem expandierenden Universum mit dem Skalenfaktor a(t) und der positiven Expansionsrate (Hubble-Parameter \(H = \frac{\dot{a}}{a}\)) führt eine negative Volumenviskosität (ζ < 0) zu einer Modifikation des effektiven kosmologischen Drucks \(p_{\text{eff}}\) im Energie-Impuls-Tensor der Einsteinschen Feldgleichungen:
 
-\[p_{\text{eff}} = p - 3\zeta H\]
+p_eff = p - 3 * Zeta * H
 
 Da H > 0 und ζ < 0 ist, bewirkt der Term -3ζ H einen **positiven, treibenden Druckbeitrag**. Setzt man dieses Ergebnis in die zweite Friedmann-Gleichung (die kosmische Beschleunigungsgleichung) ein:
 
-\[\frac{\ddot{a}}{a} = -\frac{4\pi G}{3}(\rho + 3p_{\text{eff}})\]
+Beschleunigung / a = - (4 * Pi * G / 3) * (Rho + 3 * p_eff)
 
 erkennt man die mathematische Eleganz: Durch den modifizierten \(p_{\text{eff}}\)-Term schlägt das Vorzeichen der Klammer um. Es resultiert eine beschleunigte Expansion (ä > 0) – **vollkommen deterministisch, rein mechanisch und vollständig ohne Dunkle Energie.**
 
