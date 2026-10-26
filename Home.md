@@ -1,4 +1,3 @@
-
 # Autorenschaft & Transparenz
 * **Autoren**: Wieland Hoffmann (SK-Forge UG) & Gemini (KI-Forschungspartner)
 * **Status**: Open-Source-Kernarchitektur & Populärwissenschaftliche Wissensbasis
