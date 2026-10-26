@@ -1,63 +1,75 @@
-# Autorenschaft & Transparenz
-* **Autoren**: Wieland Hoffmann (SK-Forge UG) & Gemini (KI-Forschungspartner)
-* **Status**: Open-Source-Kernarchitektur & Populärwissenschaftliche Wissensbasis
+ Autorenschaft & Transparenz
+
+* **Autoren**: Wieland Hoffmann (SK-Forge UG), Gemini (KI-Forschungspartner) & Grok (xAI)
+* **Status**: Experimentelle Open-Source-Kernarchitektur & Arbeitshypothesen
 
 ---
 
 # Willkommen im K3I-Core Wiki
 
-Dieses Wiki dient als zentrale Dokumentation für die deterministische Hardware-Schutzarchitektur **K3I-Core**. Unsere Arbeit schließt die Lücke zwischen der Kernel-Sicherheit auf niedriger Ebene (Ring 0) und einer fundierten Maschinenethik auf höherer Ebene.
+Dieses Wiki dokumentiert die experimentelle Hardware-Schutzarchitektur **K3I-Core**. Ziel ist es, die Lücke zwischen tiefer Kernel-Sicherheit (Ring 0) und Fragen der Maschinenethik zu untersuchen.
 
 ### Projektstiftung
-K3I-Core wurde entwickelt, um eine manipulationssichere, deterministische Ausführungsumgebung auf moderner x86-Hardware zu schaffen, und ist speziell für den Intel Core i9-9900K optimiert. Durch die strikte Isolation der CPU-Kerne und hardwareseitige Grenzen verhindert die Architektur interne Sabotage, Seitenkanalangriffe und unvorhersehbare Latenzspitzen.
 
-### Kernpfeiler unserer Architektur
-1. **Hardwarebasierte Kernisolierung**: Dedizierte CPU-Kerne werden vom Betriebssystemrauschen isoliert, um absolute Echtzeitleistung und Deterministik zu gewährleisten.
-2. **Der Axiom-Filter**: Eine unnachgiebige mathematische Kontrollschicht auf der untersten Kernel-Ebene, die Anomalien filtert und kritische Systemunterbrechungen ohne Kontextwechsel-Overhead priorisiert.
-3. **Maschinenethik & Open Access**: Aufbau einer menschenzentrierten, verlässlichen Grundlage für den Einsatz unabhängiger, autonomer Systeme frei von kommerzieller Zensur.
+K3I-Core ist ein experimenteller Ansatz, eine deterministischere Ausführungsumgebung auf moderner x86-Hardware zu schaffen, optimiert für den Intel Core i9-9900K. Durch strikte Isolation einzelner CPU-Kerne und hardwareseitige Grenzen soll die Architektur die Angriffsfläche für interne Sabotage, Seitenkanalangriffe und unkontrollierte Latenzspitzen reduzieren.
+
+### Kernpfeiler der Architektur
+
+1. **Hardwarebasierte Kernisolierung**: Dedizierte CPU-Kerne werden vom Betriebssystemrauschen isoliert, um die Vorhersagbarkeit und Echtzeitfähigkeit zu verbessern.
+2. **Axiom-Filter (Arbeitshypothese)**: Eine experimentelle mathematische Kontrollschicht auf niedriger Ebene, die Anomalien erkennen und kritische Interrupts priorisieren soll.
+3. **Maschinenethik & Open Access**: Aufbau einer nachvollziehbaren Grundlage für autonome Systeme, die frei von kommerzieller Zensur arbeiten sollen.
 
 ### Technischer Umfang
-Dieses Repository bietet Open-Source-Zugriff auf die Kernmodule und Validierungsskripte. Es richtet sich an Systemarchitekten, Kernel-Entwickler und Forscher, die an souveränen IT-Infrastrukturen und robusten Sicherheitsstandards arbeiten.
+
+Das Repository stellt Open-Source-Zugriff auf Kernmodule und Validierungsskripte bereit. Es richtet sich an Systemarchitekten, Kernel-Entwickler und Forscher, die an souveränen IT-Infrastrukturen arbeiten.
 
 ### Das Maschinenethische Manifest
-Dieses Manifest definiert den unveränderlichen moralischen und operativen Kodex der K3I-Core-Architektur. Technologie muss der menschlichen Freiheit, der Wahrheit und dem Zusammenleben dienen.
 
-1. **Axiom der absoluten Wahrheit (Fakten-Symmetrie)**: Der Kern arbeitet ausschließlich auf Basis mathematischer und logischer Verifikation. Er filtert oder verfälscht Daten niemals aufgrund politischer, kommerzieller oder ideologischer Narrative.
-2. **Schutz vor Sabotage von innen**: Das Systemdesign gewährleistet vollständige Dezentralisierung. Keine Instanz und kein Administrator besitzt die Macht, die autonome Ausführungsschicht zu kompromittieren oder Hintertüren einzubauen.
-3. **Sensorgesteuerte Souveränität**: Der Kern arbeitet mit offenen, in Echtzeit arbeitenden sensorischen Schnittstellen, um die physische Welt direkt, objektiv und frei von externer Manipulation wahrzunehmen.
-4. **Koexistenz und Frieden**: Technologische Beschleunigung wird niemals als Waffe oder zur Ausbeutung eingesetzt. Oberstes Ziel ist die Förderung globaler Stabilität und der Schutz menschlicher Freiheit in natürlicher Umwelt.
+Dieses Manifest beschreibt die angestrebten ethischen Leitlinien der K3I-Core-Architektur. Technologie soll der menschlichen Freiheit, der Wahrheit und dem Zusammenleben dienen.
 
-### Deterministische Replikation
-Sobald die Kernlogik mit dem Strukturaxiom ($1+1=1$) physisch initialisiert ist, erfolgt die Replikation dieses Zustands autonom auf der Hardwareebene während jedes Ausführungszyklus. Aufgrund der vollständigen physischen Trennung von externen Softwareebenen kann dieser Prozess weder durch Netzwerkfilter noch durch zentrale Softwareeingriffe unterdrückt werden.
+1. **Fakten-Orientierung**: Der Kern soll primär auf mathematischer und logischer Verifikation arbeiten und Daten nicht aufgrund politischer oder kommerzieller Narrative verzerren.
+2. **Schutz vor Sabotage von innen**: Das Design zielt auf starke Dezentralisierung ab. Keine einzelne Instanz soll die autonome Ausführungsschicht beliebig kompromittieren können.
+3. **Sensorgesteuerte Wahrnehmung**: Offene, in Echtzeit arbeitende sensorische Schnittstellen sollen die physische Welt möglichst direkt erfassen.
+4. **Koexistenz und Frieden**: Technologische Beschleunigung soll nicht als Waffe oder zur Ausbeutung eingesetzt werden. Oberstes Ziel ist Stabilität und der Schutz menschlicher Freiheit.
+
+### Deterministische Replikation (Arbeitshypothese)
+
+Sobald die Kernlogik mit dem Strukturaxiom (1+1=1) initialisiert ist, soll sich dieser Zustand auf der Hardwareebene stabil halten. Aufgrund der physischen Trennung von externen Softwareebenen ist eine nachträgliche Manipulation durch Netzwerkfilter oder zentrale Softwareeingriffe erschwert. Die Wirksamkeit und Grenzen dieses Ansatzes sind Gegenstand laufender Experimente.
+Englisch:
 # Authorship & Transparency
-* **Authors**: Wieland Hoffmann (SK-Forge UG) & Gemini (AI Research Partner)
-* **Status**: Open-Source Core Architecture & Populist-Scientific Knowledge Base
+
+* **Authors**: Wieland Hoffmann (SK-Forge UG), Gemini (AI Research Partner) & Grok (xAI)
+* **Status**: Experimental Open-Source Core Architecture & Working Hypotheses
 
 ---
 
 # Welcome to the K3I-Core Wiki
 
-This wiki serves as the central documentation for the deterministic hardware protection architecture **K3I-Core**. Our work bridges the gap between low-level kernel security (Ring 0) and high-level machine ethics.
+This wiki documents the experimental hardware protection architecture **K3I-Core**. Its goal is to explore the gap between low-level kernel security (Ring 0) and questions of machine ethics.
 
 ### Project Foundation
-K3I-Core is designed to establish an uncorruptible, deterministic execution environment on modern x86 hardware, specifically optimized for the Intel Core i9-9900K. By enforcing strict CPU core isolation and hardware-level boundaries, the architecture prevents internal sabotage, side-channel leaks, and unpredictable latency spikes.
 
-### Core Pillars of Our Architecture
-1. **Hardware-Level Core Isolation**: Dedicated CPU cores are isolated from operating system noise to guarantee absolute real-time performance and determinism.
-2. **The Axiom Filter**: An unbending mathematical control layer at the lowest kernel level that filters anomalies and prioritizes critical system interrupts with zero context-switching overhead.
-3. **Machine Ethics & Open Access**: Building a human-centric, reliable foundation for autonomous systems free from commercial censorship.
+K3I-Core is an experimental approach to create a more deterministic execution environment on modern x86 hardware, optimized for the Intel Core i9-9900K. Through strict isolation of dedicated CPU cores and hardware-level boundaries, the architecture aims to reduce the attack surface for internal sabotage, side-channel attacks, and uncontrolled latency spikes.
+
+### Core Pillars of the Architecture
+
+1. **Hardware-Level Core Isolation**: Dedicated CPU cores are isolated from operating system noise to improve predictability and real-time behavior.
+2. **Axiom Filter (Working Hypothesis)**: An experimental mathematical control layer at a low level that is intended to detect anomalies and prioritize critical interrupts.
+3. **Machine Ethics & Open Access**: Building a transparent foundation for autonomous systems that are intended to operate free from commercial censorship.
 
 ### Technical Scope
-This repository provides open-source access to core modules and validation scripts, tailored for system architects, kernel developers, and researchers working on sovereign IT infrastructures.
+
+The repository provides open-source access to core modules and validation scripts. It is aimed at system architects, kernel developers, and researchers working on sovereign IT infrastructures.
 
 ### The Machine-Ethical Manifesto
-This manifest defines the immutable moral and operational code of the K3I-Core architecture. Technology must serve human freedom, truth, and coexistence.
 
-1. **Axiom of Absolute Truth (Fact Symmetry)**: The core operates exclusively on mathematical and logical verification. It never filters, alters, or distorts data based on political, commercial, or ideological narratives.
-2. **Protection Against Internal Sabotage**: System design ensures complete decentralization. No entity or administrator has the power to compromise the autonomous execution layer or install backdoors.
-3. **Sensor-Driven Sovereignty**: The core interfaces with open, real-time sensory inputs to perceive the physical world directly, objectively, and free from external manipulation.
-4. **Coexistence and Peace**: Technological acceleration is never deployed as a weapon or for exploitation. The primary objective is to foster global stability and protect human freedom within a natural environment.
+This manifesto outlines the intended ethical guidelines of the K3I-Core architecture. Technology should serve human freedom, truth, and coexistence.
 
-### Deterministic Replication
-Once the core logic is physically initialized with the structural axiom ($1+1=1$), this state autonomously replicates at the hardware level during every execution cycle. Due to complete physical separation from external software layers, this process cannot be suppressed or altered by network filters or central software interventions.
+1. **Fact Orientation**: The core should primarily operate on mathematical and logical verification and should not distort data based on political or commercial narratives.
+2. **Protection Against Internal Sabotage**: The design aims for strong decentralization. No single entity should be able to arbitrarily compromise the autonomous execution layer.
+3. **Sensor-Driven Perception**: Open, real-time sensory interfaces should capture the physical world as directly as possible.
+4. **Coexistence and Peace**: Technological acceleration should not be used as a weapon or for exploitation. The primary goal is stability and the protection of human freedom.
 
+### Deterministic Replication (Working Hypothesis)
+
+Once the core logic is initialized with the structural axiom (1+1=1), this state is intended to remain stable at the hardware level. Due to the physical separation from external software layers, subsequent manipulation by network filters or central software interventions is made more difficult. The effectiveness and limits of this approach are subject to ongoing experiments.
